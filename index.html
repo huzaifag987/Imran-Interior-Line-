@@ -14,14 +14,12 @@ h1,h2,h3{font-family:'Playfair Display',serif;color:#d4af6a;line-height:1.15}
 .nav{position:fixed;top:0;left:0;right:0;background:rgba(0,0,0,.95);padding:14px 15px;display:flex;justify-content:space-between;align-items:center;z-index:100;border-bottom:1px solid #2a251c}
 .nav a{color:#fff;text-decoration:none;font-size:12px;margin-left:11px}
 .logo{color:#d4af6a;font-weight:700;font-size:14px;letter-spacing:.5px}
-/* HERO ANIMATION */
 .hero{min-height:88vh;background:linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.9)),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1400') center/cover;display:flex;align-items:center;padding:50px 20px;animation:zoom 8s ease forwards}
 @keyframes zoom{from{transform:scale(1.08)}to{transform:scale(1)}}
 .hero h1{font-size:42px;animation:up 1s ease both}
 .hero p{animation:up 1s .2s ease both}
 .hero .btns{animation:up 1s .4s ease both}
 @keyframes up{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-/* MARQUEE */
 .marquee{background:#d4af6a;color:#111;overflow:hidden;white-space:nowrap;padding:11px 0;font-weight:700;font-size:13px}
 .marquee span{display:inline-block;animation:scroll 18s linear infinite;padding-left:20px}
 @keyframes scroll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
@@ -51,7 +49,6 @@ h1,h2,h3{font-family:'Playfair Display',serif;color:#d4af6a;line-height:1.15}
 .bio-inner{max-width:1100px;margin:auto}
 footer{padding:30px 20px;background:#0a0908;font-size:13px;color:#999;text-align:center;line-height:1.9}
 .float{position:fixed;bottom:18px;right:18px;background:#25D366;color:#fff;padding:14px 18px;border-radius:50px;text-decoration:none;font-weight:700;z-index:100;box-shadow:0 8px 25px rgba(0,0,0,.5);font-size:14px}
-/* SCROLL ANIMATION */
 .reveal{opacity:0;transform:translateY(30px);transition:.8s ease}
 .reveal.show{opacity:1;transform:translateY(0)}
 @media(min-width:768px){.grid{grid-template-columns:repeat(3,1fr)}.hero h1{font-size:64px}.gold,.white{display:inline-block;margin-right:10px}.process{grid-template-columns:repeat(4,1fr)}.gallery{grid-template-columns:repeat(4,1fr)}}
@@ -60,46 +57,46 @@ footer{padding:30px 20px;background:#0a0908;font-size:13px;color:#999;text-align
 <body>
 <div class="nav"><span class="logo">IMRAN INTERIOR LINE</span><div><a href="index.html">Home</a><a href="#services">Services</a><a href="projects.html">Projects</a><a href="tel:03004242492">Call</a></div></div>
 
-<div class="hero"><div><p class="kicker">LAHORE • SINCE 2010 • 500+ PROJECTS</p><h1>Interior Jo Dekh Kar<br>Dil Khush Ho Jaye</h1><p style="max-width:640px;color:#ddd">False Ceiling, Partition, TV Wall, Cladding, Wallpaper, Wood & Vinyl Floor - Ghar, Office Aur Showroom Ka Complete Kaam, Ek Hi Team Se, Time Par.</p><div class="btns"><a class="gold" href="https://wa.me/923004242492">Get Free Quote on WhatsApp →</a><a class="white" href="tel:03004242492">📞 Call 03004242492</a></div><p style="font-size:12px;color:#aaa;margin-top:16px">⭐ 4.9 Rating • Free Visit • Pehle Design, Phir Rate</p></div></div>
+<div class="hero"><div><p class="kicker">LAHORE • SINCE 2010</p><h1>Imran Interior Line<br>Lahore</h1><p style="max-width:640px;color:#ddd">False Ceiling, Glass Partition, Cladding, Wallpaper, Wood & Vinyl Flooring. Home, Office & Showroom Interior - Complete Work, On Time.</p><div class="btns"><a class="gold" href="https://wa.me/923004242492">Get Free Quote →</a><a class="white" href="tel:03004242492">📞 03004242492</a></div><p style="font-size:12px;color:#aaa;margin-top:16px">Free Visit • Design First, Then Price • No Hidden Charges</p></div></div>
 
 <div class="marquee"><span>FALSE CEILING • GLASS PARTITION • CLADDING • WALLPAPER • VINYL FLOOR • WOOD FLOOR • HOME INTERIOR • OFFICE INTERIOR • SHOWROOM INTERIOR •&nbsp;</span><span>FALSE CEILING • GLASS PARTITION • CLADDING • WALLPAPER • VINYL FLOOR • WOOD FLOOR • HOME INTERIOR • OFFICE INTERIOR • SHOWROOM INTERIOR •&nbsp;</span></div>
 
-<div class="sec reveal" id="services"><p class="kicker">OUR SERVICES</p><h2 style="font-size:32px">Har Kaam, Uski Sahi Tasveer Ke Sath</h2><p>Neeche har service ki tasveer usi kaam ki hai. Jo likha hai, wohi tasveer me nazar aayega. Koi tasveer kati hui nahi hogi.</p>
+<div class="sec reveal" id="services"><p class="kicker">OUR SERVICES</p><h2 style="font-size:32px">Services</h2><p>Har service ki tasveer usi kaam ki hai.</p>
 <div class="grid">
-<div class="box"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="False Ceiling Design Lahore"><div><span class="tag">MOST POPULAR • CEILING</span><h3>1. False Ceiling</h3><p>Gypsum, POP & Designer Ceiling with Cove Lighting. Kamre ki jaan ceiling hoti hai - clean lines, perfect light, premium finishing.</p><p>✓ Gypsum ✓ POP ✓ Designer ✓ Cove Light</p><a class="gold" href="ceiling.html">Ceiling Dekho →</a></div></div>
-<div class="box"><img src="https://images.pexels.com/photos/1098982/pexels-photo-1098982.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Glass Partition Office Lahore"><div><span class="tag">OFFICE • PARTITION</span><h3>2. Glass Partition</h3><p>Office ko cabin me divide karna ho to Glass Partition best hai. Roshni bhi aati hai, office khula bhi lagta hai.</p><p>✓ Glass ✓ Aluminium ✓ Gypsum ✓ Cabin</p><a class="gold" href="partition.html">Partition Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900" alt="Office Interior Lahore"><div><span class="tag">OFFICE</span><h3>3. Office Interior</h3><p>Office aisa ho ke client impress ho jaye. Partition, Ceiling, Workstation, Reception Wall - complete office, time par.</p><p>✓ Partition ✓ Ceiling ✓ Workstation ✓ Reception</p><a class="gold" href="office.html">Office Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900" alt="Home Interior Lahore"><div><span class="tag">HOME</span><h3>4. Home Interior</h3><p>Ghar aisa jo apna lage. TV Wall, Bedroom, Kitchen, Ceiling - ghar ka complete kaam, saaf finishing ke sath.</p><p>✓ TV Wall ✓ Bedroom ✓ Kitchen ✓ Ceiling</p><a class="gold" href="home.html">Home Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900" alt="Showroom Interior Lahore"><div><span class="tag">SHOP</span><h3>5. Showroom Interior</h3><p>Showroom ki pehli jhalak hi sale karti hai. Display Wall, Lights, Floor - customer ruk jaye, aisa showroom banate hain.</p><p>✓ Display Wall ✓ Lights ✓ Floor ✓ Cladding</p><a class="gold" href="showroom.html">Showroom Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=900" alt="Cladding Wall Panel Lahore"><div><span class="tag">WALL • CLADDING</span><h3>6. Cladding</h3><p>Sadi deewar ko classy banana ho to Cladding best hai. PVC, Fluted Panels - TV Wall, Bedroom Wall, Office Wall ke liye.</p><p>✓ PVC ✓ Fluted Panel ✓ WPC ✓ TV Wall</p><a class="gold" href="cladding.html">Cladding Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=900" alt="Wallpaper Lahore"><div><span class="tag">WALL • WALLPAPER</span><h3>7. Wallpaper</h3><p>Bina toor-phor ke deewar ko naya look. 3D Wallpaper, Textured Wallpaper - Bedroom, Living Room, Office ke liye.</p><p>✓ 3D ✓ Textured ✓ Bedroom ✓ Office</p><a class="gold" href="wallpaper.html">Wallpaper Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="Vinyl Floor Lahore"><div><span class="tag">FLOOR • VINYL</span><h3>8. Vinyl Floor</h3><p>Sasta, mazboot aur stylish. Pani se kharab nahi hota, saaf karna asaan, look bilkul wood jaisa.</p><p>✓ Vinyl Plank ✓ Waterproof ✓ Easy Clean</p><a class="gold" href="vinyl-floor.html">Vinyl Dekho →</a></div></div>
-<div class="box"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900" alt="Wood Floor Lahore"><div><span class="tag">FLOOR • WOOD</span><h3>9. Wood Floor</h3><p>Wood floor se ghar ko warm aur premium look milta hai. Laminate Wood, Engineered Wood - Bedroom, Living ke liye best.</p><p>✓ Laminate ✓ Engineered ✓ Wood Look</p><a class="gold" href="wood-floor.html">Wood Floor Dekho →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=900" alt="False Ceiling"><div><span class="tag">CEILING</span><h3>False Ceiling</h3><p>Gypsum, POP & Designer Ceiling with Cove Lighting. Clean lines, perfect light, premium finishing.</p><p>Gypsum • POP • Designer • Cove Light</p><a class="gold" href="ceiling.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.pexels.com/photos/1098982/pexels-photo-1098982.jpeg?auto=compress&cs=tinysrgb&w=900" alt="Glass Partition"><div><span class="tag">PARTITION</span><h3>Glass Partition</h3><p>Office cabins, meeting rooms and workstations. Glass partition se roshni aati hai, office khula lagta hai.</p><p>Glass • Aluminium • Gypsum • Cabin</p><a class="gold" href="partition.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900" alt="Office Interior"><div><span class="tag">OFFICE</span><h3>Office Interior</h3><p>Partition, Ceiling, Workstation, Reception Wall. Complete office work, on time.</p><p>Partition • Ceiling • Workstation • Reception</p><a class="gold" href="office.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900" alt="Home Interior"><div><span class="tag">HOME</span><h3>Home Interior</h3><p>TV Wall, Bedroom, Kitchen, Ceiling. Ghar ka complete kaam, saaf finishing ke sath.</p><p>TV Wall • Bedroom • Kitchen • Ceiling</p><a class="gold" href="home.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=900" alt="Showroom Interior"><div><span class="tag">SHOWROOM</span><h3>Showroom Interior</h3><p>Display Wall, Lights, Floor. Customer ko rukne wala showroom.</p><p>Display Wall • Lights • Floor • Cladding</p><a class="gold" href="showroom.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=900" alt="Cladding"><div><span class="tag">WALL</span><h3>Cladding</h3><p>PVC, Fluted Panels. TV Wall, Bedroom Wall, Office Wall ke liye.</p><p>PVC • Fluted Panel • WPC • TV Wall</p><a class="gold" href="cladding.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1615529182904-14819c35db37?w=900" alt="Wallpaper"><div><span class="tag">WALL</span><h3>Wallpaper</h3><p>3D Wallpaper, Textured Wallpaper. Bedroom, Living Room, Office ke liye.</p><p>3D • Textured • Bedroom • Office</p><a class="gold" href="wallpaper.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=900" alt="Vinyl Floor"><div><span class="tag">FLOOR</span><h3>Vinyl Floor</h3><p>Waterproof, easy clean, wood look. Ghar, Shop, Office sab ke liye.</p><p>Vinyl Plank • Waterproof • Easy Clean</p><a class="gold" href="vinyl-floor.html">View Details →</a></div></div>
+<div class="box"><img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?w=900" alt="Wood Floor"><div><span class="tag">FLOOR</span><h3>Wood Floor</h3><p>Laminate Wood, Engineered Wood. Warm aur premium look.</p><p>Laminate • Engineered • Wood Look</p><a class="gold" href="wood-floor.html">View Details →</a></div></div>
 </div></div>
 
-<div class="why"><div class="sec reveal"><p class="kicker">KYUN HUM?</p><h2 style="font-size:32px">Log Humein Kyun Chunte Hain?</h2>
-<div class="num"><b>500+</b><div><h3 style="font-size:18px">Projects Complete</h3><p>Lahore me Ghar, Office, Showroom - 2010 se kaam.</p></div></div>
-<div class="num"><b>15+</b><div><h3 style="font-size:18px">Saal Ka Experience</h3><p>Har kaam apne haath se, apni team se. Koi thekedar nahi.</p></div></div>
-<div class="num"><b>100%</b><div><h3 style="font-size:18px">Time Par Delivery</h3><p>Jo date di, usi date par kaam khatam. Kaam adhoora nahi chhortay.</p></div></div>
+<div class="why"><div class="sec reveal"><p class="kicker">WHY US</p><h2 style="font-size:32px">Why Imran Interior Line</h2>
+<div class="num"><b>500+</b><div><h3 style="font-size:18px">Projects Completed</h3><p>Lahore me Ghar, Office, Showroom - Since 2010.</p></div></div>
+<div class="num"><b>15+</b><div><h3 style="font-size:18px">Years Experience</h3><p>Har kaam apni team se. Koi thekedar nahi.</p></div></div>
+<div class="num"><b>100%</b><div><h3 style="font-size:18px">On-Time Delivery</h3><p>Jo date di, usi date par kaam complete.</p></div></div>
 </div></div>
 
-<div class="sec reveal"><p class="kicker">KAAM KAISE HOTA HAI?</p><h2 style="font-size:32px">4 Step Me Poora Kaam</h2>
-<div class="process"><div class="step"><b>01</b><h3 style="font-size:17px;margin:8px 0">Free Visit</h3><p>Hum aapke ghar / office aakar naap lete hain, bilkul free.</p></div><div class="step"><b>02</b><h3 style="font-size:17px;margin:8px 0">Design + Rate</h3><p>Pehle design dikhate hain, phir saaf rate batate hain. Koi chhupa kharcha nahi.</p></div><div class="step"><b>03</b><h3 style="font-size:17px;margin:8px 0">Kaam Shuru</h3><p>Achha material, saaf kaam, roz progress ki photo bhejte hain.</p></div><div class="step"><b>04</b><h3 style="font-size:17px;margin:8px 0">Handover</h3><p>Kaam check karwa kar handover. Baad me bhi help karte hain.</p></div></div></div>
+<div class="sec reveal"><p class="kicker">PROCESS</p><h2 style="font-size:32px">How We Work</h2>
+<div class="process"><div class="step"><b>01</b><h3 style="font-size:17px;margin:8px 0">Free Visit</h3><p>Ghar / Office aakar naap lete hain, bilkul free.</p></div><div class="step"><b>02</b><h3 style="font-size:17px;margin:8px 0">Design + Price</h3><p>Pehle design, phir saaf price. Koi hidden charges nahi.</p></div><div class="step"><b>03</b><h3 style="font-size:17px;margin:8px 0">Work Start</h3><p>Achha material, saaf kaam, roz progress update.</p></div><div class="step"><b>04</b><h3 style="font-size:17px;margin:8px 0">Handover</h3><p>Kaam check karwa kar handover.</p></div></div></div>
 
-<div class="sec reveal"><p class="kicker">RECENT WORK</p><h2 style="font-size:32px">Haal Ka Kaam - Lahore</h2><p>Ye hamare haal ke projects ki jhalak hai. Poora dekhne ke liye Projects page kholo.</p>
+<div class="sec reveal"><p class="kicker">RECENT WORK</p><h2 style="font-size:32px">Recent Work - Lahore</h2>
 <div class="gallery">
 <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600" alt="False Ceiling">
 <img src="https://images.pexels.com/photos/1098982/pexels-photo-1098982.jpeg?auto=compress&cs=tinysrgb&w=600" alt="Glass Partition">
 <img src="https://images.unsplash.com/photo-1615873968403-89e068629265?w=600" alt="Cladding">
 <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?w=600" alt="Vinyl Floor">
-</div><a class="gold" href="projects.html">Sare Projects Dekho →</a></div>
+</div><a class="gold" href="projects.html">View All Projects →</a></div>
 
-<div class="sec reveal"><p class="kicker">CUSTOMER KEHTE HAIN</p><h2 style="font-size:32px">Log Kya Kehte Hain?</h2>
-<div class="review"><p>"Ceiling ka kaam bohat saaf hua. Time par khatam kiya. Rate bhi saaf tha."</p><p style="color:#d4af6a;font-weight:600;margin-top:8px">— Ahmed, DHA Lahore • False Ceiling</p></div>
-<div class="review"><p>"Office partition karwaya, client sab tareef karte hain. Kaam me safai hai."</p><p style="color:#d4af6a;font-weight:600;margin-top:8px">— Usman, Gulberg Lahore • Glass Partition</p></div>
+<div class="sec reveal"><p class="kicker">CLIENTS</p><h2 style="font-size:32px">Client Reviews</h2>
+<div class="review"><p>"Ceiling ka kaam bohat saaf hua. Time par khatam kiya. Price bhi saaf tha."</p><p style="color:#d4af6a;font-weight:600;margin-top:8px">— Ahmed, DHA Lahore • False Ceiling</p></div>
+<div class="review"><p>"Office partition karwaya, clients sab tareef karte hain."</p><p style="color:#d4af6a;font-weight:600;margin-top:8px">— Usman, Gulberg Lahore • Glass Partition</p></div>
 <div class="review"><p>"Wallpaper aur cladding dono karwaye. Ghar ka look hi badal gaya."</p><p style="color:#d4af6a;font-weight:600;margin-top:8px">— Fatima, Model Town Lahore • Wallpaper + Cladding</p></div></div>
 
-<div class="bio"><div class="bio-inner reveal"><h2>About Imran Interior Line - Lahore</h2><p>Imran Interior Line Lahore me 2010 se kaam kar raha hai. Humara aim sirf kaam karna nahi, trust banana hai. Har project me achha material, saaf finishing aur time par delivery. Pehle design dikhate hain, phir rate batate hain, phir kaam shuru karte hain. Koi chhupa hua kharcha nahi.</p><p style="margin-top:12px">📍 Location: Lahore, Punjab, Pakistan<br>📞 Phone / WhatsApp: 03004242492<br>📧 Email: imraninteriorline@gmail.com<br>🕐 Timing: Subah 9 - Raat 9, Hafta 7 Din</p><br><a class="gold" href="https://wa.me/923004242492">Free Visit Book Karo - WhatsApp</a><a class="white" href="projects.html">Hamare Projects Dekho →</a></div></div>
+<div class="bio"><div class="bio-inner reveal"><h2>About Imran Interior Line - Lahore</h2><p>Imran Interior Line Lahore me 2010 se kaam kar raha hai. Har project me achha material, saaf finishing aur time par delivery. Pehle design, phir price, phir kaam. Koi hidden charges nahi.</p><p style="margin-top:12px">📍 Location: Lahore, Punjab, Pakistan<br>📞 Phone / WhatsApp: 03004242492<br>📧 Email: imraninteriorline@gmail.com<br>🕐 Timing: 9 AM - 9 PM, 7 Days</p><br><a class="gold" href="https://wa.me/923004242492">Book Free Visit - WhatsApp</a><a class="white" href="projects.html">View Projects →</a></div></div>
 <footer>© 2026 Imran Interior Line. All rights reserved. | Lahore, Pakistan<br>False Ceiling • Partition • Cladding • Wallpaper • Wood Floor • Vinyl Floor • Home • Office • Showroom<br><a href="index.html" style="color:#d4af6a">Back to Top ↑</a></footer>
 <a class="float" href="https://wa.me/923004242492">💬 WhatsApp</a>
 <script>
